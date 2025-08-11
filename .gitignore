@@ -1,0 +1,8 @@
+# Local data, indexes, models, secrets
+rag_data/
+data/
+.env
+*.env
+*.log
+*.tmp
+.DS_Store
